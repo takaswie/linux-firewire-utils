@@ -13,7 +13,7 @@ configuration ROM (``config-rom-pretty-printer``), for listing devices (``lsfire
 ``firewire-phy-command``).
 
 The latest release is
-`version 0.5.1 <https://git.kernel.org/pub/scm/utils/ieee1394/linux-firewire-utils.git/tag/?h=v0.5.1>`_
+`version 0.5.2 <https://git.kernel.org/pub/scm/utils/ieee1394/linux-firewire-utils.git/tag/?h=v0.5.2>`_
 
 Installation
 ============
