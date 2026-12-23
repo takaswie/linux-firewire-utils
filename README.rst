@@ -49,7 +49,7 @@ GNU GPL v2; see the file COPYING.
 Links
 =====
 
-Report bugs to linux1394-devel@lists.sourceforge.net.
+Report bugs to linux1394@lists.linux.dev.
 
 home page: `<http://ieee1394.docs.kernel.org/>`_
 
