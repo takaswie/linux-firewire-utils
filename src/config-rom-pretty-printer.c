@@ -374,9 +374,10 @@ static int fulfill_orphan_blocks(const uint8_t *data, ssize_t length, struct lis
 
 static bool bus_info_block_is_big_endian(const uint8_t *data, ssize_t length, size_t offset)
 {
-    const uint32_t quadlet = ((uint32_t *)data)[offset + 1];
+    const uint32_t quadlet = ((uint32_t)(data[4] << 24)) | ((uint32_t)(data[5] << 16)) |
+                             ((uint32_t)(data[6] << 8)) | ((uint32_t) data[7]);
 
-    return quadlet == 0x1394;
+    return quadlet == 0x31333934;
 }
 
 static int print_blocks(const uint8_t *data, ssize_t data_length, struct list_head *head);
